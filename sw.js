@@ -2,8 +2,7 @@ const CACHE_NAME = 'joy-editor-v1';
 const ASSETS = [
   './',
   './index.html',
-  './manifest.json',
-  './icon.svg'
+  './manifest.json'
 ];
 
 self.addEventListener('install', (event) => {
